@@ -28,3 +28,5 @@ License
 This project is licensed under the MIT License.
 
 You can include this description in your README.md file and further expand it with specific installation instructions, examples of API usage, and any other relevant information for users who want to explore and learn from your project.
+
+[More public APIs by Rahul Kumar](https://github.com/RahulKumar-06-08-1999#trace-an-api-request)
